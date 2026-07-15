@@ -1,0 +1,7 @@
+User-agent: *
+Allow: /
+Disallow: /admin/
+Disallow: /agent/
+Disallow: /api/
+
+Sitemap: https://studycyprus.com/sitemap.xml
